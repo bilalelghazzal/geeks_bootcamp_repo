@@ -71,4 +71,5 @@ def intelligence_with_tools(prompt:str) -> str:
 if __name__ == "__main__":
     result = intelligence_with_tools(prompt="What's the weather like in Paris today?")
     print("Tool Calling Output:")
+    print("result :"\n)
     print(result)
