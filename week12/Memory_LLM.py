@@ -24,6 +24,7 @@ def basic_intelligence(prompt: str) -> str:
     return response.choices[0].message.content
 
 # memory layer
+#without memery
 
 def ask_without_memory() -> str:
     client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
