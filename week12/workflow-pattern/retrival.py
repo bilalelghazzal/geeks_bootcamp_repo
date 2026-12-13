@@ -95,6 +95,7 @@ final_response.source
 # Question that doesn't trigger the tool
 # --------------------------------------------------------------
 
+#indique behavior
 messages = [
     {"role": "system", "content": system_prompt},
     {"role": "user", "content": "What is the weather in Tokyo?"},
